@@ -21,7 +21,30 @@ This project delivers all three — using SQL analysis, machine learning,
 and an operational Power BI dashboard.
 
 ---
+### Metric Definition — Churned Customer MRR
 
+| Attribute | Description |
+|---|---|
+| Definition | Total monthly charges associated with customers who have already churned |
+| Formula | SUM(MonthlyCharges) WHERE Churn_Flag = 1 |
+| Population | Churned customers |
+| Time Horizon | Monthly revenue equivalent |
+| Currency | USD (source currency confirmation pending) |
+| Calculated Value | 139,131 |
+
+**Interpretation:**
+
+This metric represents the monthly revenue associated with
+customers who have already churned. It does not represent
+predicted future revenue at risk or cumulative historical
+revenue loss.
+
+**Limitation:**
+
+This metric should not be used directly to estimate
+recoverable revenue through future retention interventions.
+Such estimates require an assessment of churn risk among
+currently active customers.
 ## 💡 Key Findings
 
 | Finding | Detail |
