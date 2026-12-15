@@ -29,7 +29,7 @@ and an operational Power BI dashboard.
 | Formula | SUM(MonthlyCharges) WHERE Churn_Flag = 1 |
 | Population | Churned customers |
 | Time Horizon | Monthly revenue equivalent |
-| Currency | USD (source currency confirmation pending) |
+| Currency | USD assumed for presentation; original source documentation does not explicitly specify the currency, and no currency conversion has been applied. |
 | Calculated Value | 139,131 |
 
 **Interpretation:**
