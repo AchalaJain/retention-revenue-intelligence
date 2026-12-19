@@ -52,7 +52,7 @@ currently active customers.
 | Overall churn rate | 26.6% — 1 in 4 customers lost |
 | Monthly revenue at risk | ₹1,39,131 (30.5% of total MRR) |
 | Highest risk segment | Month-to-month + Fiber optic + Electronic check — **60.4% churn rate** |
-| Critical retention window | Months 0–6 — only 46.7% retention vs 88.1% at month 36+ |
+| Observed retention by tenure | 46.7% among customers with 0–6 months of tenure versus 88.1% among those with 36+ months; cross-sectional association, not a survival estimate. |
 | Model selected | Logistic Regression (AUC 0.835, Churn Recall 0.57) |
 | Annual recoverable MRR | **₹3,33,912** at 20% retention rate |
 
