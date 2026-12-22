@@ -97,8 +97,7 @@ Two models trained and compared:
 34 additional at-risk customers caught per scoring cycle vs Random Forest, 
 worth ₹2,516/month in additionally recoverable revenue.
 
-Model calibration: avg predicted probability (0.267) matches actual 
-churn rate (0.266) — confirming reliable probability scores.
+**Preliminary calibration check:** The mean predicted churn probability (26.7%) is close to the observed churn rate (26.6%). However, aggregate agreement alone does not establish reliable probability calibration across risk groups. Further validation using a calibration curve on held-out data is required.
 
 ### Part 3 — CLV Scoring & Retention Priority Matrix
 Every customer scored on two metrics:
