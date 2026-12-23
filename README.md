@@ -9,7 +9,7 @@
 
 ## 📌 Business Problem
 
-The telecom customer dataset shows an observed churn proportion of **26.6% (1,869 out of 7,032 customers)**. This represents the proportion of customers labeled as churned in the dataset, rather than an annualized churn rate — with nearly **₹1,39,131 in monthly recurring revenue at risk**. 
+The telecom customer dataset shows an observed churn proportion of **26.6% (1,869 out of 7,032 customers)**. This represents the proportion of customers labeled as churned in the dataset, rather than an annualized churn rate — with nearly **₹1,39,131 Churned Customer  MRR**. 
 
 The business needed answers to three questions:
 1. **Who** is most likely to churn?
