@@ -92,9 +92,7 @@ Two models trained and compared:
 | Recall (Churned) | 0.48 | **0.57** |
 | Precision (Churned) | **0.64** | 0.63 |
 
-**Selected: Logistic Regression** — higher recall on churned class means 
-34 additional at-risk customers caught per scoring cycle vs Random Forest, 
-worth ₹2,516/month in additionally recoverable revenue.
+**Model comparison:** Logistic Regression achieved higher churn-class recall (57%) than Random Forest (48%), with comparable AUC-ROC scores (0.835 vs. 0.836). Among the 374 actual churners in the held-out test set, this represents approximately 34 more correctly identified churners. Future identification counts and recoverable revenue depend on the scoring population, model performance and retention intervention effectiveness.
 
 **Preliminary calibration check:** The mean predicted churn probability (26.7%) is close to the observed churn rate (26.6%). However, aggregate agreement alone does not establish reliable probability calibration across risk groups. Further validation using a calibration curve on held-out data is required.
 
